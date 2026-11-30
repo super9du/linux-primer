@@ -56,6 +56,18 @@
                     "target": "_blank",
                     "url": "https://gitee.com/super9du/linux-primer",
                     "name": "Gitee"
+                },
+                {
+                    "target": "_blank",
+                    "url": "https://go-lab.top/",
+                    "name": "不卷造物",
+                    "showInFooter": true
+                },
+                {
+                    "target": "_blank",
+                    "url": "https://blog.go-lab.top/",
+                    "name": "个人博客",
+                    "showInFooter": true
                 }
             ],
             "footer": {
